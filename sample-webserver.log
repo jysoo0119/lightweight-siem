@@ -1,0 +1,16 @@
+192.168.1.100 - admin [17/Dec/2025:14:30:15 +0800] "GET /index.html HTTP/1.1" 200 1234
+192.168.1.100 - admin [17/Dec/2025:14:30:20 +0800] "GET /admin/dashboard HTTP/1.1" 200 5678
+10.0.0.50 - attacker [17/Dec/2025:14:30:25 +0800] "GET /admin/login HTTP/1.1" 401 0
+10.0.0.50 - attacker [17/Dec/2025:14:30:26 +0800] "POST /admin/login HTTP/1.1" 401 0
+10.0.0.50 - attacker [17/Dec/2025:14:30:27 +0800] "POST /admin/login HTTP/1.1" 401 0
+10.0.0.50 - attacker [17/Dec/2025:14:30:28 +0800] "POST /admin/login HTTP/1.1" 401 0
+192.168.1.105 - user1 [17/Dec/2025:14:31:00 +0800] "GET /api/users HTTP/1.1" 200 2345
+192.168.1.105 - user1 [17/Dec/2025:14:31:05 +0800] "POST /api/data HTTP/1.1" 201 890
+10.0.0.50 - sqlinjection [17/Dec/2025:14:31:10 +0800] "GET /search?q=1' UNION SELECT * FROM users-- HTTP/1.1" 500 0
+192.168.1.200 - admin [17/Dec/2025:14:31:15 +0800] "DELETE /api/users/123 HTTP/1.1" 200 45
+192.168.1.100 - admin [17/Dec/2025:14:31:20 +0800] "GET /reports HTTP/1.1" 200 8900
+10.0.0.50 - scanner [17/Dec/2025:14:31:25 +0800] "GET /wp-admin HTTP/1.1" 404 0
+10.0.0.50 - scanner [17/Dec/2025:14:31:26 +0800] "GET /phpmyadmin HTTP/1.1" 404 0
+192.168.1.105 - user1 [17/Dec/2025:14:31:30 +0800] "GET /profile HTTP/1.1" 200 1200
+192.168.1.100 - admin [17/Dec/2025:14:31:35 +0800] "PUT /api/settings HTTP/1.1" 200 234
+192.168.1.100 [17/Dec/2025:14:31:35 +0800] "PUT /api/settings HTTP/1.1" 200 234

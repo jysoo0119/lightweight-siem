@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+# Lightweight Maven wrapper (POSIX). If `mvn` exists run it; otherwise instruct user.
+if command -v mvn >/dev/null 2>&1; then
+  mvn "$@"
+  exit $?
+fi
+echo "Maven not found. Install Maven or run the project on Windows where a bootstrap script can download Maven." >&2
+exit 1

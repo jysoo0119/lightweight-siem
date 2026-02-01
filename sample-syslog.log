@@ -1,0 +1,15 @@
+Dec 17 14:25:30 prod-server sshd[1234]: Accepted password for john from 192.168.1.100 port 54321 ssh2
+Dec 17 14:26:00 prod-server sshd[1235]: Accepted password for jane from 192.168.1.101 port 54322 ssh2
+Dec 17 14:27:15 prod-server sshd[1236]: Failed password for root from 10.0.0.50 port 22 ssh2
+Dec 17 14:27:16 prod-server sshd[1237]: Failed password for root from 10.0.0.50 port 22 ssh2
+Dec 17 14:27:17 prod-server sshd[1238]: Failed password for root from 10.0.0.50 port 22 ssh2
+Dec 17 14:27:18 prod-server sshd[1239]: Failed password for admin from 10.0.0.50 port 22 ssh2
+Dec 17 14:27:19 prod-server sshd[1240]: Failed password for admin from 10.0.0.50 port 22 ssh2
+Dec 17 14:28:00 prod-server kernel: [12345.678901] iptables: DROP IN=eth0 OUT= SRC=10.0.0.50 DST=192.168.1.1 PROTO=TCP SPT=44444 DPT=22
+Dec 17 14:28:30 prod-server sshd[1241]: Accepted password for john from 192.168.1.100 port 54323 ssh2
+Dec 17 14:29:00 prod-server systemd[1]: Started Session 123 of user john
+Dec 17 14:29:15 prod-server sudo: john : TTY=pts/0 ; PWD=/home/john ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Dec 17 14:29:30 prod-server sshd[1242]: Failed password for testuser from 192.168.1.200 port 55000 ssh2
+Dec 17 14:30:00 prod-server cron[5678]: (root) CMD (/usr/local/bin/backup.sh)
+Dec 17 14:30:30 prod-server sshd[1243]: Accepted password for jane from 192.168.1.101 port 54324 ssh2
+Dec 17 14:31:00 prod-server kernel: [12456.789012] Out of memory: Kill process 9999 (chrome) score 850

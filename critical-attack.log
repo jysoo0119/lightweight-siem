@@ -1,0 +1,7 @@
+192.168.1.100 - admin [18/Dec/2025:10:00:00 +0800] "GET /index.html HTTP/1.1" 200 1234
+10.0.0.99 - hacker [18/Dec/2025:10:01:00 +0800] "GET /search?id=1' UNION SELECT username,password FROM users-- HTTP/1.1" 500 0
+10.0.0.99 - hacker [18/Dec/2025:10:01:05 +0800] "GET /admin/config.php HTTP/1.1" 200 5678
+10.0.0.99 - hacker [18/Dec/2025:10:01:10 +0800] "POST /upload.php?file=shell.php HTTP/1.1" 200 890
+10.0.0.99 - hacker [18/Dec/2025:10:01:15 +0800] "GET /../../../../etc/passwd HTTP/1.1" 500 0
+10.0.0.99 - hacker [18/Dec/2025:10:01:20 +0800] "POST /api/exec?cmd=whoami;cat /etc/shadow HTTP/1.1" 500 0
+192.168.1.105 - user1 [18/Dec/2025:10:02:00 +0800] "GET /profile.html HTTP/1.1" 200 2345

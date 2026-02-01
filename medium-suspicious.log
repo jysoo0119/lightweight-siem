@@ -1,0 +1,10 @@
+192.168.1.100 - admin [18/Dec/2025:11:00:00 +0800] "GET /index.html HTTP/1.1" 200 1234
+192.168.1.100 - admin [18/Dec/2025:11:00:05 +0800] "GET /about.html HTTP/1.1" 200 2345
+192.168.1.100 - admin [18/Dec/2025:11:00:10 +0800] "POST /contact HTTP/1.1" 200 890
+10.0.0.75 - scanner [18/Dec/2025:11:01:00 +0800] "GET /wp-admin HTTP/1.1" 404 0
+10.0.0.75 - scanner [18/Dec/2025:11:01:05 +0800] "GET /phpmyadmin HTTP/1.1" 404 0
+10.0.0.75 - scanner [18/Dec/2025:11:01:10 +0800] "GET /administrator HTTP/1.1" 404 0
+192.168.1.105 - user1 [18/Dec/2025:11:02:00 +0800] "DELETE /api/cache HTTP/1.1" 200 45
+192.168.1.105 - user1 [18/Dec/2025:11:02:05 +0800] "PUT /api/settings HTTP/1.1" 200 234
+192.168.1.110 - user2 [18/Dec/2025:11:03:00 +0800] "GET /products HTTP/1.1" 200 5678
+192.168.1.110 - user2 [18/Dec/2025:11:03:05 +0800] "GET /cart HTTP/1.1" 200 3456

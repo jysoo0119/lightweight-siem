@@ -1,0 +1,2 @@
+id,timestamp,source_ip,log_type,raw_message,normalized_fields
+3,2025-12-04T07:36:58.941852Z,127.0.0.1,syslog,Dec  4 15:30:00 testhost sshd[1234]: User login successful,"{""pid"": ""1234"", ""message"": ""User login successful"", ""process"": ""sshd"", ""hostname"": ""testhost"", ""timestamp"": ""Dec  4 15:30:00""}"

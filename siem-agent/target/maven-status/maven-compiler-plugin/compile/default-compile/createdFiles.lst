@@ -1,0 +1,7 @@
+com\siem\agent\collector\WindowsLogCollector.class
+com\siem\agent\webserver\SimpleWebServer$RequestHandler.class
+com\siem\agent\collector\WebLogTailer.class
+com\siem\agent\watcher\LogFileWatcher.class
+com\siem\agent\AgentApplication.class
+com\siem\agent\webserver\SimpleWebServer.class
+com\siem\agent\sender\LogSender.class
